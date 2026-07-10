@@ -1,0 +1,55 @@
+---
+description: Tailor resumes for UX research roles from the base resume
+globs: "**/applications/**/*.md"
+alwaysApply: false
+---
+
+# Resume Tailoring
+
+Tailor a base resume to a specific role without rewriting from scratch.
+
+## Source of Truth
+
+- Start from `@base-resume.md`
+- Use `jd-analysis.md` in the same application folder for keyword and gap guidance
+- Reference `@portfolio/case-studies.md` for project evidence
+
+## UX Researcher Bullet Pattern
+
+Each bullet should follow: **Problem → method → sample → insight → impact**
+
+- Quantify where possible (study size, time saved, metric moved)
+- Use JD keywords naturally in context — no keyword stuffing
+- Rewrite only bullets that need alignment; preserve truthful facts
+
+## Section Priority
+
+1. Research Experience
+2. Methods
+3. Tools
+4. Impact
+5. Portfolio link
+
+## ATS Formatting
+
+Avoid tables, columns, icons, headers, and footers — these are ATS-unfriendly.
+
+Use bullet points for Education and Certifications sections.
+
+## Deliverables
+
+1. Full tailored resume in Markdown (save to `applications/{company}-{role}/resume.md`) — no change log in this file; first line is `# [Candidate Name]` then contact line. PDF export uses `title-block=false` so the name appears once from markdown only (never via `--metadata title`, which garbles special characters on Windows).
+2. Change log (save separately to `applications/{company}-{role}/resume-change-log.md`):
+
+```markdown
+# Resume Change Log: [Company] — [Role]
+
+- [Section/bullet]: [what changed and why, tied to JD requirement]
+```
+
+## Rules
+
+- Label contract or freelance roles on the date line (e.g. `| Contract`) when overlapping with other employment
+- For subcontractor arrangements on the same project, use a footnote under the primary employer rather than a duplicate entry (e.g. T.G. O'Brien under ARA)
+- Never fabricate experience, tools, or outcomes
+- If evidence is missing, note the gap in the change log instead of inventing it

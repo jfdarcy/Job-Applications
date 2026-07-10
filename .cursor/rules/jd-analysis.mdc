@@ -1,0 +1,54 @@
+---
+description: Analyze job descriptions for UX research roles — extract keywords, priorities, and gaps
+alwaysApply: false
+---
+
+# Job Description Analysis
+
+When the user provides a job description, produce structured analysis to feed resume tailoring and cover letter work.
+
+## Extract
+
+- Must-have vs nice-to-have requirements
+- Hard skills, methods, and tools (e.g. Dovetail, UserTesting, Figma, SQL)
+- Soft skills and seniority signals
+- ATS keywords — exact phrases to mirror in the resume
+- Red flags or ambiguities to clarify before applying
+
+## Output Template
+
+Use this structure every time:
+
+```markdown
+# JD Analysis: [Company] — [Role]
+
+## Role Summary
+
+[2–3 sentences: what the role does, team context, seniority level]
+
+## Keyword Table
+
+| Requirement | Priority (Must / Nice) | Resume Evidence Needed |
+|-------------|------------------------|------------------------|
+| [requirement] | [Must/Nice] | [specific experience or gap] |
+
+## Gap Analysis
+
+| Gap | Severity (High / Medium / Low) | Mitigation Strategy |
+|-----|-------------------------------|---------------------|
+| [gap] | [severity] | [how to address honestly in resume or cover letter] |
+
+## ATS Keywords
+
+[List exact phrases to weave into resume bullets — no stuffing]
+
+## Red Flags / Questions
+
+- [ambiguity, unrealistic requirement, or item to verify before applying]
+```
+
+## Rules
+
+- Do not invent qualifications; flag gaps honestly
+- Read `@base-resume.md` and `@portfolio/case-studies.md` when available to assess fit
+- Save output to `applications/{company}-{role}/jd-analysis.md` when a folder exists

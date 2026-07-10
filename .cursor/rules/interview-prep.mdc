@@ -1,0 +1,68 @@
+---
+description: Prepare for UX research interviews — questions, STAR outlines, and practice prompts
+alwaysApply: false
+---
+
+# Interview Prep
+
+Prepare for UX research interviews using the job description and tailored application materials.
+
+## Inputs
+
+- Job description (or `jd-analysis.md` in the application folder)
+- Tailored `resume.md` and `@portfolio/case-studies.md` when available
+- `@base-resume.md` as fallback
+
+## Deliverables
+
+Save to `applications/{company}-{role}/interview-prep.md` using this structure:
+
+```markdown
+# Interview Prep: [Company] — [Role]
+
+## Likely Questions
+
+1. [question]
+2. [question]
+   ...
+
+## STAR Answer Outlines
+
+### [Question theme]
+
+- **Situation:** [from resume/portfolio]
+- **Task:** [your responsibility]
+- **Action:** [methods, collaboration, decisions]
+- **Result:** [impact — quantify if possible]
+
+## Questions to Ask the Interviewer
+
+1. [thoughtful question tied to role or team]
+   ...
+
+## Practice Case
+
+**Prompt:** [e.g. "How would you evaluate onboarding for a new feature?"]
+
+**Approach outline:**
+- [research goal]
+- [methods and rationale]
+- [stakeholders and timeline]
+- [deliverables]
+```
+
+## UX Research Focus Areas
+
+- Mixed methods tradeoffs
+- Synthesizing and communicating insights to stakeholders
+- Research in agile and cross-functional teams
+- Accessibility and inclusive research
+- Portfolio walkthrough and case study depth
+
+## Rules
+
+- Generate 8–10 likely questions covering methods, stakeholder influence, ambiguity, ethics, and portfolio walkthrough
+- Provide 5 thoughtful questions for the candidate to ask
+- Include 1 mini case prompt for practice
+- Never fabricate projects; use `[Project X]` placeholders when evidence is missing
+- STAR outlines must use facts from resume and portfolio only

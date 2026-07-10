@@ -1,0 +1,48 @@
+---
+description: Write concise, role-specific cover letters for UX research applications
+alwaysApply: false
+---
+
+# Cover Letter
+
+Generate a concise cover letter mapped to a specific job description.
+
+## Inputs
+
+- Job description (or `job-description.md` / `jd-analysis.md` in the application folder)
+- `@base-resume.md` for evidence
+- `@portfolio/case-studies.md` for project detail when needed
+
+## Length and Structure
+
+250–350 words, three short paragraphs:
+
+1. **Hook** — tied to company, product, or a specific research challenge from the JD
+2. **Evidence** — two blocks mapped to top JD requirements, each citing real experience
+3. **Close** — genuine interest in the role + portfolio link
+
+## Tone
+
+- Direct and specific
+- No generic praise ("I am passionate about...", "I have always admired...")
+- Must reference real experience from `@base-resume.md` only
+
+## Deliverables
+
+1. Cover letter (save to `applications/{company}-{role}/cover-letter.md`) — submission content only; no requirement mapping in this file
+2. Requirement mapping (save separately to `applications/{company}-{role}/cover-letter-requirement-mapping.md`):
+
+```markdown
+# Requirement Mapping: [Company] — [Role]
+
+- [JD requirement] → [evidence used from resume/portfolio]
+- [JD requirement] → [evidence used]
+- [JD requirement] → [evidence used]
+```
+
+Export PDF: `.\scripts\export-cover-letter-pdf.ps1 -InputFile applications\{company}-{role}\cover-letter.md`
+
+## Rules
+
+- Never fabricate qualifications or projects
+- If a requirement lacks evidence, acknowledge transferable skills honestly rather than inventing experience

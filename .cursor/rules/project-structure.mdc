@@ -1,0 +1,64 @@
+---
+description: Folder layout and naming conventions for job applications
+alwaysApply: true
+---
+
+# Project Structure
+
+```
+Job-Applications/
+  base-resume.md
+  applications/
+    STATUS.md
+    {company}-{role}/
+      job-description.md
+      jd-analysis.md
+      resume.md
+      resume-change-log.md
+      cover-letter.md
+      cover-letter-requirement-mapping.md
+      interview-prep.md
+      notes.md
+  portfolio/
+    case-studies.md
+  scripts/
+    export-pdf.ps1
+    export-cover-letter-pdf.ps1
+  templates/
+    resume.css
+    cover-letter.css
+```
+
+# Workflow Skills
+
+Invoke explicitly in chat (project skills in `.cursor/skills/`):
+
+| Skill | Purpose |
+|-------|---------|
+| `new-application` | Scaffold folder, save JD, run gap analysis |
+| `analyze-job-fit` | Gap analysis vs base resume and portfolio |
+| `tailor-application` | Tailored resume + cover letter |
+| `prep-interview` | Interview questions, STAR outlines, practice case |
+
+Typical pipeline: `new-application` → `tailor-application` → `prep-interview`
+
+# PDF Export
+
+```powershell
+.\scripts\export-pdf.ps1 -InputFile applications\{company}-{role}\resume.md
+.\scripts\export-cover-letter-pdf.ps1 -InputFile applications\{company}-{role}\cover-letter.md
+```
+
+# Naming
+
+- Application folders: `{company}-{role}` — lowercase, hyphenated (e.g. `stripe-senior-ux-researcher`)
+- Reference `@base-resume.md` as the source of truth; never duplicate resume content in rules
+- Reference `@portfolio/case-studies.md` for project evidence and STAR stories
+
+# File Conventions
+
+- Save JD analysis to `jd-analysis.md` before tailoring resume or cover letter
+- One folder per application; do not mix multiple roles in one folder
+- Keep `notes.md` for status, contacts, and follow-up dates
+- `applications/STATUS.md` is the canonical cross-application roll-up; add a row per application and bump its status as the application moves stages
+- Status values: `Drafting` → `Ready to submit` → `Submitted` → `Screen` → `Interview` → `Offer` / `Rejected` / `Withdrawn`

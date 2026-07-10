@@ -1,0 +1,19 @@
+# Private application materials (never commit)
+applications/*
+!applications/.gitkeep
+base-resume.md
+portfolio/
+
+# Generated artifacts
+*.pdf
+.tmp-*
+.tmp-*.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Local Cursor state (optional; rules/skills are tracked)
+.cursor/projects/
