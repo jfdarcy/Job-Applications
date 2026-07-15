@@ -21,8 +21,9 @@ Read in order:
 
 1. `applications/{company}-{role}/job-description.md` or `jd-analysis.md`
 2. `applications/{company}-{role}/resume.md` (tailored, if exists)
-3. `@portfolio/case-studies.md`
-4. `@base-resume.md` (fallback if no tailored resume)
+3. `@portfolio/projects-index.md`
+4. `@portfolio/case-studies.md`
+5. `@base-resume.md` (fallback if no tailored resume)
 
 ## Workflow
 
@@ -57,7 +58,7 @@ Generate 8–10 questions covering:
 
 ### Step 3: STAR outlines
 
-For 4–5 top question themes, write STAR outlines using resume and portfolio facts only:
+For 4–5 top question themes, write STAR outlines using resume, projects index, and case study facts only:
 
 - **Situation** — from real project context
 - **Task** — your responsibility
@@ -121,5 +122,5 @@ Update `notes.md` timeline with "Interview prep created" and interview date if p
 
 - Never fabricate projects or outcomes
 - STAR outlines must cite real resume/portfolio evidence
-- Prioritize case studies from `@portfolio/case-studies.md` for depth
+- Use `@portfolio/projects-index.md` to find relevant projects; expand with `@portfolio/case-studies.md` for depth
 - Keep language direct — no filler

@@ -22,7 +22,8 @@ Read in order:
 1. `applications/{company}-{role}/jd-analysis.md` (or run `analyze-job-fit` first)
 2. `applications/{company}-{role}/job-description.md`
 3. `@base-resume.md`
-4. `@portfolio/case-studies.md`
+4. `@portfolio/projects-index.md`
+5. `@portfolio/case-studies.md`
 
 ## Workflow
 
@@ -51,7 +52,7 @@ Start from `@base-resume.md`. Save to `applications/{company}-{role}/resume.md`.
 - Bullet pattern: Problem → method → sample → insight → impact
 - Use JD keywords naturally — no stuffing
 - ATS-safe: no tables, columns, or icons
-- Pull project detail from `@portfolio/case-studies.md` when resume bullets are thin
+- Search `@portfolio/projects-index.md` to pick the best projects for this JD; pull narrative detail from `@portfolio/case-studies.md` when bullets are thin
 
 Save change log separately to `resume-change-log.md` (not in `resume.md`):
 
@@ -78,7 +79,7 @@ Save requirement mapping separately to `cover-letter-requirement-mapping.md` (no
 ```markdown
 # Requirement Mapping: [Company] — [Role]
 
-- [JD requirement] → [evidence from resume/portfolio]
+- [JD requirement] → [evidence from resume, projects index, or case study]
 - [JD requirement] → [evidence]
 - [JD requirement] → [evidence]
 ```

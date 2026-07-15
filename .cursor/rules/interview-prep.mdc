@@ -10,7 +10,7 @@ Prepare for UX research interviews using the job description and tailored applic
 ## Inputs
 
 - Job description (or `jd-analysis.md` in the application folder)
-- Tailored `resume.md` and `@portfolio/case-studies.md` when available
+- Tailored `resume.md`, `@portfolio/projects-index.md`, and `@portfolio/case-studies.md` when available
 - `@base-resume.md` as fallback
 
 ## Deliverables
@@ -65,4 +65,4 @@ Save to `applications/{company}-{role}/interview-prep.md` using this structure:
 - Provide 5 thoughtful questions for the candidate to ask
 - Include 1 mini case prompt for practice
 - Never fabricate projects; use `[Project X]` placeholders when evidence is missing
-- STAR outlines must use facts from resume and portfolio only
+- STAR outlines must use facts from resume, projects index, and case studies only

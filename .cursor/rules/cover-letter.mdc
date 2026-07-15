@@ -11,6 +11,7 @@ Generate a concise cover letter mapped to a specific job description.
 
 - Job description (or `job-description.md` / `jd-analysis.md` in the application folder)
 - `@base-resume.md` for evidence
+- `@portfolio/projects-index.md` for project selection and keyword matching
 - `@portfolio/case-studies.md` for project detail when needed
 
 ## Length and Structure
@@ -35,7 +36,7 @@ Generate a concise cover letter mapped to a specific job description.
 ```markdown
 # Requirement Mapping: [Company] — [Role]
 
-- [JD requirement] → [evidence used from resume/portfolio]
+- [JD requirement] → [evidence used from resume, projects index, or case study]
 - [JD requirement] → [evidence used]
 - [JD requirement] → [evidence used]
 ```

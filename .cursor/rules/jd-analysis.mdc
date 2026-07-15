@@ -50,5 +50,5 @@ Use this structure every time:
 ## Rules
 
 - Do not invent qualifications; flag gaps honestly
-- Read `@base-resume.md` and `@portfolio/case-studies.md` when available to assess fit
+- Read `@base-resume.md`, `@portfolio/projects-index.md`, and `@portfolio/case-studies.md` when available to assess fit
 - Save output to `applications/{company}-{role}/jd-analysis.md` when a folder exists

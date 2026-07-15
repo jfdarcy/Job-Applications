@@ -3,6 +3,8 @@
 Short summaries for cover letters, STAR stories, and interview prep.
 Copy to `portfolio/case-studies.md` locally (gitignored) and replace with your own projects.
 
+For a searchable inventory of all career projects, use `portfolio/projects-index.md` (see `examples/portfolio-projects-index.example.md`).
+
 ---
 
 ## [Project Title]

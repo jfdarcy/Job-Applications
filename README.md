@@ -2,7 +2,7 @@
 
 A Cursor-powered workflow for UX research job applications: gap analysis, tailored resumes and cover letters, PDF export, and interview prep.
 
-This public repo shares the **framework only** — scripts, templates, Cursor rules/skills, and fictional examples. Your real resume, applications, portfolio case studies, and PDFs stay local (gitignored).
+This public repo shares the **framework only** — scripts, templates, Cursor rules/skills, and fictional examples. Your real resume, applications, portfolio index, case studies, and PDFs stay local (gitignored).
 
 ## What's included
 
@@ -13,13 +13,14 @@ This public repo shares the **framework only** — scripts, templates, Cursor ru
 | `scripts/` | Pandoc PDF export (LaTeX or Edge fallback) |
 | `templates/` | Resume and cover letter CSS |
 | `examples/` | Fictional application folder and template files |
+| `examples/portfolio-projects-index.example.md` | Projects index template — copy to `portfolio/projects-index.md` locally |
 | `base-resume.example.md` | Resume structure template — copy to `base-resume.md` locally |
 
 ## What's private (gitignored)
 
 - `applications/` — real application folders, tracker, recruiter correspondence
 - `base-resume.md` — your source-of-truth resume (PII)
-- `portfolio/` — case studies and STAR evidence
+- `portfolio/` — projects index, case studies, and STAR evidence
 - `*.pdf` — generated exports
 
 ## Quick start
@@ -36,7 +37,9 @@ cd C:\Dev\Job-Applications
 # Create local-only files (not tracked by git)
 Copy-Item base-resume.example.md base-resume.md
 New-Item -ItemType Directory -Path portfolio -Force
-# Add portfolio/case-studies.md with your own project summaries
+Copy-Item examples\portfolio-projects-index.example.md portfolio\projects-index.md
+Copy-Item examples\portfolio-case-studies.example.md portfolio\case-studies.md
+# Replace portfolio files with your own project summaries
 ```
 
 ### 2. Install PDF export dependencies
@@ -136,7 +139,8 @@ Use this when relocating an existing repo to `C:\Dev\Job-Applications`:
 - [ ] 5. Verify gitignored private files copied over:
        - base-resume.md
        - applications/ (all company folders, STATUS.md)
-       - portfolio/
+       - portfolio/projects-index.md
+       - portfolio/case-studies.md
        - any *.pdf exports you need
 - [ ] 6. Smoke test:
        - git status

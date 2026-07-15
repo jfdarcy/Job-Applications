@@ -1,7 +1,7 @@
 ---
 name: analyze-job-fit
 description: >-
-  Compares a job description against base-resume.md and portfolio case studies.
+  Compares a job description against base-resume.md, portfolio projects index, and case studies.
   Identifies missing ATS keywords, tools, and methodologies to highlight.
   Use when the user pastes a JD, asks about job fit, gap analysis, keyword gaps,
   or whether they should apply.
@@ -16,7 +16,8 @@ End-to-end gap analysis between the candidate's materials and a job description.
 
 1. Job description (pasted in chat or `applications/{company}-{role}/job-description.md`)
 2. `@base-resume.md` — always read
-3. `@portfolio/case-studies.md` — read for evidence beyond resume bullets
+3. `@portfolio/projects-index.md` — search for evidence beyond resume bullets (breadth)
+4. `@portfolio/case-studies.md` — read for depth on flagship projects
 
 ## Workflow
 
@@ -39,13 +40,13 @@ Extract and categorize:
 
 ### Step 2: Map evidence
 
-For each requirement, search resume and case studies for:
+For each requirement, search resume, projects index, and case studies for:
 
 - Direct match (same keyword or equivalent experience)
 - Partial match (related method/tool/domain — note transferable framing)
 - No match (gap)
 
-Do not invent qualifications. Use portfolio case studies when resume bullets lack detail.
+Do not invent qualifications. Search `@portfolio/projects-index.md` first when resume bullets are thin; use `@portfolio/case-studies.md` for narrative depth.
 
 ### Step 3: Output
 
@@ -62,7 +63,7 @@ Use this template:
 
 | Requirement | Priority | Status (Match / Partial / Gap) | Evidence or Action |
 |-------------|----------|-------------------------------|-------------------|
-| [keyword/tool/method] | Must/Nice | Match/Partial/Gap | [resume bullet, case study, or honest gap note] |
+| [keyword/tool/method] | Must/Nice | Match/Partial/Gap | [resume bullet, projects index row, case study, or honest gap note] |
 
 ## Gaps to Address
 

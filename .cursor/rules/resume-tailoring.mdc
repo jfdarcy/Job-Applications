@@ -12,7 +12,8 @@ Tailor a base resume to a specific role without rewriting from scratch.
 
 - Start from `@base-resume.md`
 - Use `jd-analysis.md` in the same application folder for keyword and gap guidance
-- Reference `@portfolio/case-studies.md` for project evidence
+- Reference `@portfolio/projects-index.md` to find evidence for gap analysis and bullet selection
+- Reference `@portfolio/case-studies.md` for narrative depth when expanding bullets
 
 ## UX Researcher Bullet Pattern
 

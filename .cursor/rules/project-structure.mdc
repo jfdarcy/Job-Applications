@@ -20,6 +20,7 @@ Job-Applications/
       interview-prep.md
       notes.md
   portfolio/
+    projects-index.md
     case-studies.md
   scripts/
     export-pdf.ps1
@@ -36,7 +37,7 @@ Invoke explicitly in chat (project skills in `.cursor/skills/`):
 | Skill | Purpose |
 |-------|---------|
 | `new-application` | Scaffold folder, save JD, run gap analysis |
-| `analyze-job-fit` | Gap analysis vs base resume and portfolio |
+| `analyze-job-fit` | Gap analysis vs base resume, projects index, and case studies |
 | `tailor-application` | Tailored resume + cover letter |
 | `prep-interview` | Interview questions, STAR outlines, practice case |
 
@@ -53,7 +54,8 @@ Typical pipeline: `new-application` → `tailor-application` → `prep-interview
 
 - Application folders: `{company}-{role}` — lowercase, hyphenated (e.g. `stripe-senior-ux-researcher`)
 - Reference `@base-resume.md` as the source of truth; never duplicate resume content in rules
-- Reference `@portfolio/case-studies.md` for project evidence and STAR stories
+- Reference `@portfolio/projects-index.md` for searchable project evidence across your career
+- Reference `@portfolio/case-studies.md` for deep narratives and STAR stories
 
 # File Conventions
 

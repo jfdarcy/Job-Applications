@@ -67,7 +67,7 @@ Write the full JD to `job-description.md`:
 
 Follow the `analyze-job-fit` skill:
 
-1. Read `@base-resume.md` and `@portfolio/case-studies.md`
+1. Read `@base-resume.md`, `@portfolio/projects-index.md`, and `@portfolio/case-studies.md`
 2. Compare against the saved JD
 3. Write output to `jd-analysis.md`
 
